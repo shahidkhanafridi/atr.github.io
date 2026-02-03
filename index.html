@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ATS Rentals | Premium Car Rental Karachi</title>
+    <script src="https://unpkg.com/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        @theme {
+            --color-ats-blue: #1e3a8a;
+            --color-ats-red: #dc2626;
+        }
+        html { scroll-behavior: smooth; }
+    </style>
+</head>
+<body class="bg-gray-50 font-sans text-gray-900">
+
+    <nav class="sticky top-0 z-50 flex items-center justify-between bg-white px-6 py-4 shadow-md md:px-12">
+        <div class="text-2xl font-black tracking-tighter text-ats-blue">
+            ATS <span class="text-ats-red">RENTALS</span>
+        </div>
+        <div class="hidden space-x-8 font-semibold text-gray-700 md:flex">
+            <a href="#home" class="hover:text-ats-blue">Home</a>
+            <a href="#fleet" class="hover:text-ats-blue">Our Fleet</a>
+            <a href="#about" class="hover:text-ats-blue">About Us</a>
+            <a href="#contact" class="hover:text-ats-blue">Contact</a>
+        </div>
+        <a href="tel:+923453108121" class="rounded-full bg-ats-blue px-6 py-2 font-bold text-white transition hover:bg-blue-800">
+            <i class="fas fa-phone mr-2"></i>Call Now
+        </a>
+    </nav>
+
+    <section id="home" class="relative flex min-h-[70vh] items-center justify-center bg-gray-900 text-white">
+        <div class="absolute inset-0 z-0 opacity-50">
+            <img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&q=80&w=1920" alt="Hero Car" class="h-full w-full object-cover">
+        </div>
+        <div class="relative z-10 px-6 text-center">
+            <h1 class="mb-4 text-4xl font-extrabold md:text-6xl">Premium Car Rental in Karachi</h1>
+            <p class="mx-auto mb-8 max-w-2xl text-lg text-gray-200 md:text-xl">
+                Reliable, affordable, and well-maintained vehicles for corporate and personal use. Starting from PKR 5,000/Day.
+            </p>
+            <div class="flex flex-wrap justify-center gap-4">
+                <a href="#fleet" class="rounded-md bg-ats-red px-8 py-3 text-lg font-bold transition hover:bg-red-700">Explore Fleet</a>
+                <a href="#contact" class="rounded-md bg-white px-8 py-3 text-lg font-bold text-ats-blue transition hover:bg-gray-100">Book Reservation</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="fleet" class="bg-white py-20 px-6 md:px-12">
+        <div class="mx-auto max-w-7xl">
+            <div class="mb-12 text-center">
+                <h2 class="text-3xl font-bold text-ats-blue md:text-4xl">Our Exclusive Fleet</h2>
+                <div class="mx-auto mt-2 h-1 w-24 bg-ats-red"></div>
+            </div>
+            
+            <div class="grid grid-cols-1 gap-8 md:grid-cols-3">
+                <div class="group overflow-hidden rounded-xl border border-gray-100 bg-white shadow-lg transition hover:shadow-2xl">
+                    <img src="https://images.unsplash.com/photo-1623854275532-68347123983d?auto=format&fit=crop&q=80&w=600" alt="Toyota Corolla" class="h-56 w-full object-cover transition group-hover:scale-105">
+                    <div class="p-6">
+                        <div class="mb-2 flex items-center justify-between">
+                            <h3 class="text-2xl font-bold">Toyota Corolla</h3>
+                            <span class="rounded bg-blue-100 px-2 py-1 text-xs font-bold text-blue-800 uppercase">Sedan</span>
+                        </div>
+                        <ul class="mb-6 space-y-2 text-sm text-gray-600">
+                            <li><i class="fas fa-check text-green-500 mr-2"></i>Automatic Transmission</li>
+                            <li><i class="fas fa-check text-green-500 mr-2"></i>1.3L Efficient Engine</li>
+                            <li><i class="fas fa-check text-green-500 mr-2"></i>Up to 5 Passengers</li>
+                        </ul>
+                        <div class="flex items-center justify-between border-t pt-4">
+                            <span class="text-xl font-black text-ats-blue">PKR 5,000<span class="text-sm font-normal text-gray-500">/day</span></span>
+                            <a href="#contact" class="rounded bg-gray-900 px-4 py-2 text-sm font-bold text-white hover:bg-black">Rent Now</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="group overflow-hidden rounded-xl border border-gray-100 bg-white shadow-lg transition hover:shadow-2xl">
+                    <img src="https://images.unsplash.com/photo-1599912027611-484b9fc447af?auto=format&fit=crop&q=80&w=600" alt="Honda Civic" class="h-56 w-full object-cover transition group-hover:scale-105">
+                    <div class="p-6">
+                        <div class="mb-2 flex items-center justify-between">
+                            <h3 class="text-2xl font-bold">Honda Civic</h3>
+                            <span class="rounded bg-blue-100 px-2 py-1 text-xs font-bold text-blue-800 uppercase">Luxury</span>
+                        </div>
+                        <ul class="mb-6 space-y-2 text-sm text-gray-600">
+                            <li><i class="fas fa-check text-green-500 mr-2"></i>Automatic / Sunroof</li>
+                            <li><i class="fas fa-check text-green-500 mr-2"></i>Premium Leather Interior</li>
+                            <li><i class="fas fa-check text-green-500 mr-2"></i>Smart Cruise Control</li>
+                        </ul>
+                        <div class="flex items-center justify-between border-t pt-4">
+                            <span class="text-xl font-black text-ats-blue">PKR 7,500<span class="text-sm font-normal text-gray-500">/day</span></span>
+                            <a href="#contact" class="rounded bg-gray-900 px-4 py-2 text-sm font-bold text-white hover:bg-black">Rent Now</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="group overflow-hidden rounded-xl border border-gray-100 bg-white shadow-lg transition hover:shadow-2xl">
+                    <img src="https://images.unsplash.com/photo-1621135802920-133df287f89c?auto=format&fit=crop&q=80&w=600" alt="Kia Sportage" class="h-56 w-full object-cover transition group-hover:scale-105">
+                    <div class="p-6">
+                        <div class="mb-2 flex items-center justify-between">
+                            <h3 class="text-2xl font-bold">Kia Sportage</h3>
+                            <span class="rounded bg-blue-100 px-2 py-1 text-xs font-bold text-blue-800 uppercase">SUV</span>
+                        </div>
+                        <ul class="mb-6 space-y-2 text-sm text-gray-600">
+                            <li><i class="fas fa-check text-green-500 mr-2"></i>AWD / Panoramic Roof</li>
+                            <li><i class="fas fa-check text-green-500 mr-2"></i>Spacious Cargo Area</li>
+                            <li><i class="fas fa-check text-green-500 mr-2"></i>Modern Safety Suite</li>
+                        </ul>
+                        <div class="flex items-center justify-between border-t pt-4">
+                            <span class="text-xl font-black text-ats-blue">PKR 12,000<span class="text-sm font-normal text-gray-500">/day</span></span>
+                            <a href="#contact" class="rounded bg-gray-900 px-4 py-2 text-sm font-bold text-white hover:bg-black">Rent Now</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="bg-gray-100 py-20 px-6 md:px-12">
+        <div class="mx-auto flex max-w-7xl flex-col items-center gap-12 md:flex-row">
+            <div class="w-full md:w-1/2">
+                <img src="https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&q=80&w=800" alt="Office" class="rounded-2xl shadow-xl">
+            </div>
+            <div class="w-full md:w-1/2">
+                <h2 class="mb-6 text-3xl font-bold text-ats-blue md:text-4xl">Your Trusted Transport Partner</h2>
+                <p class="mb-6 text-lg leading-relaxed text-gray-700">
+                    With over a decade of experience in the transport and logistics industry, ATS Rentals provides the most reliable car hire service in Karachi. We specialize in corporate leasing and inter-city travel.
+                </p>
+                <div class="grid grid-cols-2 gap-6">
+                    <div>
+                        <h4 class="font-bold text-ats-red text-xl">24/7</h4>
+                        <p class="text-sm text-gray-600">Roadside Assistance</p>
+                    </div>
+                    <div>
+                        <h4 class="font-bold text-ats-red text-xl">100%</h4>
+                        <p class="text-sm text-gray-600">Verified Vehicles</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="bg-white py-20 px-6 md:px-12">
+        <div class="mx-auto max-w-4xl rounded-3xl bg-ats-blue p-8 text-white md:p-16 shadow-2xl">
+            <div class="mb-10 text-center">
+                <h2 class="text-3xl font-bold md:text-4xl">Book Your Vehicle Today</h2>
+                <p class="mt-2 text-blue-200">Fill out the form and our team will call you back within 15 minutes.</p>
+            </div>
+            
+            <form class="grid grid-cols-1 gap-6 md:grid-cols-2">
+                <div class="flex flex-col">
+                    <label class="mb-2 text-sm font-semibold uppercase tracking-wide">Full Name</label>
+                    <input type="text" class="rounded-lg border-none bg-blue-800 p-4 text-white placeholder-blue-300 focus:ring-2 focus:ring-ats-red outline-none" placeholder="John Doe">
+                </div>
+                <div class="flex flex-col">
+                    <label class="mb-2 text-sm font-semibold uppercase tracking-wide">Phone Number</label>
+                    <input type="tel" class="rounded-lg border-none bg-blue-800 p-4 text-white placeholder-blue-300 focus:ring-2 focus:ring-ats-red outline-none" placeholder="+92 3XX XXXXXXX">
+                </div>
+                <div class="flex flex-col md:col-span-2">
+                    <label class="mb-2 text-sm font-semibold uppercase tracking-wide">Select Vehicle</label>
+                    <select class="rounded-lg border-none bg-blue-800 p-4 text-white focus:ring-2 focus:ring-ats-red outline-none">
+                        <option>Toyota Corolla (PKR 5,000/day)</option>
+                        <option>Honda Civic (PKR 7,500/day)</option>
+                        <option>Kia Sportage (PKR 12,000/day)</option>
+                        <option>Toyota Prado (PKR 25,000/day)</option>
+                    </select>
+                </div>
+                <div class="flex flex-col md:col-span-2">
+                    <label class="mb-2 text-sm font-semibold uppercase tracking-wide">Message / Pickup Address</label>
+                    <textarea rows="4" class="rounded-lg border-none bg-blue-800 p-4 text-white placeholder-blue-300 focus:ring-2 focus:ring-ats-red outline-none" placeholder="Let us know your requirements..."></textarea>
+                </div>
+                <button type="submit" class="md:col-span-2 rounded-lg bg-ats-red py-4 text-lg font-black uppercase tracking-widest transition hover:bg-red-700">
+                    Submit Inquiry
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <footer class="bg-gray-900 py-12 px-6 text-center text-white">
+        <div class="mb-8 text-2xl font-black text-white">
+            ATS <span class="text-ats-red">RENTALS</span>
+        </div>
+        <div class="mb-8 flex justify-center space-x-6 text-xl">
+            <a href="#" class="hover:text-ats-red transition"><i class="fab fa-facebook"></i></a>
+            <a href="#" class="hover:text-ats-red transition"><i class="fab fa-whatsapp"></i></a>
+            <a href="#" class="hover:text-ats-red transition"><i class="fab fa-instagram"></i></a>
+        </div>
+        <p class="text-gray-500 text-sm">
+            &copy; 2026 ATS Car Rental Karachi. All rights reserved.<br>
+            Designed by Shahid Khan Afridi
+        </p>
+    </footer>
+
+</body>
+</html>
